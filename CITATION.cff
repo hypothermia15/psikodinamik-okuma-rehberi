@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "Bu etkileşimli okuma rehberini kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+title: "Psikodinamik Psikiyatri Okuma Rehberi"
+authors:
+  - family-names: "Usta"
+    given-names: "Miraç Barış"
+    affiliation: "Ondokuz Mayıs University, Faculty of Medicine, Department of Child and Adolescent Psychiatry"
+    orcid: "https://orcid.org/0000-0002-1573-3165"
+date-released: 2026-11-21
+url: "https://miracbarisusta.com/psikodinamik-okuma-rehberi/"
+repository-code: "https://github.com/hypothermia15/psikodinamik-okuma-rehberi"
+abstract: "Glen O. Gabbard'ın Klinik Uygulamada Psikodinamik Psikiyatri kitabına çocuk ve ergen psikiyatrisi gözüyle eşlik eden etkileşimli okuma rehberi."
+keywords:
+  - psychodynamic-psychiatry
+  - child-psychiatry
+  - psychiatry
+  - medical-education
+  - reading-guide
+  - turkish
