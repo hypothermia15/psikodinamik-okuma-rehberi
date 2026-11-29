@@ -46,3 +46,9 @@ Bu bir okuma rehberidir, kitabın yerine geçmez. Kitaptan alıntı, kitabın va
 ## Lisans
 
 © 2026 Miraç Barış Usta. Tüm hakları saklıdır; ayrıntılar için [LICENSE](LICENSE).
+
+---
+
+## About (English)
+
+**Psikodinamik Psikiyatri Okuma Rehberi** is an interactive Turkish reading guide to Glen O. Gabbard’s *Psychodynamic Psychiatry in Clinical Practice* (5th ed., 2014) from a child and adolescent psychiatry perspective. It covers 15 of the book’s 19 chapters in seven steps each, compares the book’s 2014 evidence base with current literature (61 PubMed-verified references), and adds a theorist timeline, adolescence notes, a defence-mechanism game with fictional vignettes and a psychodynamic formulation worksheet. It contains no quotations or case material from the book and is not affiliated with the author or publisher. Created by Assoc. Prof. Miraç Barış Usta (Ondokuz Mayıs University). Live site: [miracbarisusta.com/psikodinamik-okuma-rehberi](https://miracbarisusta.com/psikodinamik-okuma-rehberi/).
